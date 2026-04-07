@@ -1,0 +1,23 @@
+algorithm project 
+var: i,j,q,N,g,y,x,v:integer;
+    string:[50] of character;
+
+BEGIN
+    read(N)
+    for i<-1 to N do
+        write("enter");
+        read(string[i]);
+    done;
+    for i<-1 to N do
+        case string[i] of
+            a..z,A..Z:x<-x+1;
+            "  " : y<-y+1 ;
+            a,i,o,u,e,A,O,U,I,E : v<-v+1 ;
+            0..9: g<-g+1;
+        end case ;
+
+    write("the number of leters are :" , x);
+    write("the number of numbers are : ",g);
+    write("the numbers of words are : ",y);
+
+ENd 
